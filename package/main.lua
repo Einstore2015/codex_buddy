@@ -1,3 +1,4 @@
+-- [HoloCubic platform](https://clocteck.com/pages/holocubic) | [ClocTeck website](https://clocteck.com/)
 if _G.CODEX_BUDDY_APP and _G.CODEX_BUDDY_APP.stop then
   pcall(function() _G.CODEX_BUDDY_APP.stop("reload") end)
 end

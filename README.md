@@ -2,6 +2,8 @@
 
 Codex Buddy 是一个用于 `clocteck-holocubic` 的 Codex 桌面伙伴应用，运行在 320x240 设备屏幕上。设备端应用会连接电脑端 bridge 服务，显示 Codex 会话状态、额度信息、运行状态和授权请求，并可通过设备按键直接批准或拒绝一次授权。
 
+设备资料：[HoloCubic 平台介绍](https://clocteck.com/pages/holocubic) · [ClocTeck 官网](https://clocteck.com/)
+
 ## 目录结构
 
 ```text
